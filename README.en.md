@@ -21,7 +21,6 @@ A free local module for **self-hosted Bitrix24**. Disables the checklist prompt 
 Use the same command for the initial installation and updates. Standard paths and account: `/home/bitrix/www`, `bitrix`.
 
 ```bash
-clear
 (
   set -e
   tmp_dir=$(mktemp -d /tmp/bitrix-task-checklist-no-autocomplete.XXXXXXXX)

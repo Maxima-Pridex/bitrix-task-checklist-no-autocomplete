@@ -21,7 +21,6 @@
 Одна и та же команда для первой установки и обновлений. Стандартные пути: `/home/bitrix/www`, пользователь `bitrix`.
 
 ```bash
-clear
 (
   set -e
   tmp_dir=$(mktemp -d /tmp/bitrix-task-checklist-no-autocomplete.XXXXXXXX)
