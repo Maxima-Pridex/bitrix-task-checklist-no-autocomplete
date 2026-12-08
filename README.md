@@ -27,7 +27,7 @@
   trap 'rm -rf -- "$tmp_dir"' EXIT
 
   curl -fL --retry 2 -o "$tmp_dir/source.tar.gz" \
-    https://github.com/avmaksimov/bitrix-task-checklist-no-autocomplete/archive/refs/heads/main.tar.gz
+    https://github.com/Maxima-Pridex/bitrix-task-checklist-no-autocomplete/archive/refs/heads/main.tar.gz
 
   tar -xzf "$tmp_dir/source.tar.gz" -C "$tmp_dir" \
     bitrix-task-checklist-no-autocomplete-main/local/modules/maximapridex.taskchecklistnoautocomplete
@@ -68,4 +68,6 @@
 
 Лицензия: [MIT](LICENSE).
 
-Другой модуль: [Автодобавление участников задач по упоминаниям](https://github.com/avmaksimov/bitrix-task-mentions).
+Другой модуль: [Автодобавление участников задач по упоминаниям](https://github.com/Maxima-Pridex/bitrix-task-mentions).
+
+«Максима Прайдекс» - бренд ООО «МТГ. Бизнес-решения».

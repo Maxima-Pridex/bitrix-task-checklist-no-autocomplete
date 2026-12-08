@@ -27,7 +27,7 @@ Use the same command for the initial installation and updates. Standard paths an
   trap 'rm -rf -- "$tmp_dir"' EXIT
 
   curl -fL --retry 2 -o "$tmp_dir/source.tar.gz" \
-    https://github.com/avmaksimov/bitrix-task-checklist-no-autocomplete/archive/refs/heads/main.tar.gz
+    https://github.com/Maxima-Pridex/bitrix-task-checklist-no-autocomplete/archive/refs/heads/main.tar.gz
 
   tar -xzf "$tmp_dir/source.tar.gz" -C "$tmp_dir" \
     bitrix-task-checklist-no-autocomplete-main/local/modules/maximapridex.taskchecklistnoautocomplete
@@ -68,4 +68,6 @@ This is a browser UI customization, not a server-side policy. REST, robots, mobi
 
 License: [MIT](LICENSE).
 
-Related module: [Automatically Add Task Participants from Mentions](https://github.com/avmaksimov/bitrix-task-mentions).
+Related module: [Automatically Add Task Participants from Mentions](https://github.com/Maxima-Pridex/bitrix-task-mentions).
+
+Maxima Pridex is a brand of MTG. Business Solutions.
